@@ -1,0 +1,12 @@
+{
+  "config": {
+    "window": 50,
+    "hidden": 64,
+    "layers": 2,
+    "dropout": 0.2,
+    "lr": 0.001
+  },
+  "val_rmse": 12.005146980285645,
+  "test_rmse_capped": 15.45866870880127,
+  "test_rmse_raw": 16.60784339904785
+}

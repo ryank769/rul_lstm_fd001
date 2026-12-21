@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+ckpt_*.pt
+resume_*.pt
